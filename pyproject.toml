@@ -1,0 +1,11 @@
+[project]
+name = "pushkin"
+version = "0.1.0"
+description = "Разметка ударений в русском тексте"
+requires-python = ">=3.10"
+dependencies = [
+    "ruaccent-predictor>=1.2.0",
+]
+
+[dependency-groups]
+dev = []
